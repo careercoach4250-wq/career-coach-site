@@ -4,7 +4,7 @@
   "section": "03",
   "updated": "2026-12-01",
   "goal": "By the end of the fall 2026 semester, get Tulane undergraduates to come back to Career Coach and use it every week, and learn which channel brings the students who stay.",
-  "note": "Site visitors peaked at 33 in the week of Nov 9, when 3 students used our tools 18 times (6 actions each, double the target), but nobody came back a week later and no one sent a Get Started form or booked an interview all semester, so every KPI except actions per user is behind target. None of our 47 visitors came through a tagged Instagram or TikTok link, so social sent no traffic; and after Nov 23 the tracker recorded nothing because our free Supabase database paused, so the Dec 1 visits value (20) is an estimate from Cloudflare (visits, not visitors) and the other KPIs have no entry for that gap. Because the AI Coach and roadmap builder drove 15 of 18 actions, the home page should send new visitors straight into the Coach, and the team will run the daily tracker health check so a pause is caught within a day.",
+  "note": "Site visitors peaked at 33 in the week of Nov 9, when 3 students used our tools 18 times (6 actions each, double the target), and on Dec 1 we got our first website sign-up (1 Get Started intake, counted by hand from the team Gmail because the tracker was paused); outside the website, the team counted 9 students who signed up through Instagram and TikTok DMs and 15 who joined our email list by word of mouth, which the tracker cannot see, so they are not in the sign-ups KPI. None of our 47 tracked visitors came through a tagged Instagram or TikTok link, so social is bringing interest by DM rather than site visits; and after Nov 23 the tracker recorded nothing because our free Supabase database paused, so the Dec 1 visits value (20) is a Cloudflare estimate (visits, not visitors) and the other KPIs have no entry for that gap. Because the AI Coach and roadmap builder drove 15 of 18 tool actions, the home page should send new visitors straight into the Coach, every DM reply should include the tagged Get Started link from LINKS.md so social sign-ups are counted, and the team will run the daily tracker health check so a pause is caught within a day.",
   "kpis": [
     {
       "name": "Site visits per week",
@@ -61,6 +61,10 @@
         {
           "date": "2026-11-22",
           "value": 0
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1
         }
       ]
     },
