@@ -2,9 +2,9 @@
   "venture": "Career Coach",
   "team": "Presley / Tawakol / Carr",
   "section": "03",
-  "updated": "2026-11-05",
+  "updated": "2026-12-01",
   "goal": "By the end of the fall 2026 semester, get Tulane undergraduates to come back to Career Coach and use it every week, and learn which channel brings the students who stay.",
-  "note": "This is our first day with tracker data, so there isn't enough history to show a change: 4 visitors in the last 7 days, 0 sign-ups or bookings, and 0 weekly active users. We don't know yet who the 4 visitors are, because all of them arrived today with no source tag and at least one was our own test of the site. Autumn and Mia will put the tagged links from LINKS.md in the Instagram and TikTok bios and start the daily collection rota by November 9, so that every visit has a source and we can judge each channel.",
+  "note": "Site visitors peaked at 33 in the week of Nov 9, when 3 students used our tools 18 times (6 actions each, double the target), but nobody came back a week later and no one sent a Get Started form or booked an interview all semester, so every KPI except actions per user is behind target. None of our 47 visitors came through a tagged Instagram or TikTok link, so social sent no traffic; and after Nov 23 the tracker recorded nothing because our free Supabase database paused, so the Dec 1 visits value (20) is an estimate from Cloudflare (visits, not visitors) and the other KPIs have no entry for that gap. Because the AI Coach and roadmap builder drove 15 of 18 actions, the home page should send new visitors straight into the Coach, and the team will run the daily tracker health check so a pause is caught within a day.",
   "kpis": [
     {
       "name": "Site visits per week",
@@ -18,6 +18,22 @@
         {
           "date": "2026-11-05",
           "value": 4
+        },
+        {
+          "date": "2026-11-08",
+          "value": 11
+        },
+        {
+          "date": "2026-11-15",
+          "value": 33
+        },
+        {
+          "date": "2026-11-22",
+          "value": 7
+        },
+        {
+          "date": "2026-12-01",
+          "value": 20
         }
       ]
     },
@@ -33,6 +49,18 @@
         {
           "date": "2026-11-05",
           "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
         }
       ]
     },
@@ -44,7 +72,20 @@
       "target": 35,
       "target_date": "2026-12-04",
       "decision": "Below 25% for two weeks: the home page sends new students straight into the one tool that activates best instead of showing all five.",
-      "series": []
+      "series": [
+        {
+          "date": "2026-11-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 9.7
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0.0
+        }
+      ]
     },
     {
       "name": "Weekly active users",
@@ -58,6 +99,18 @@
         {
           "date": "2026-11-05",
           "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 3
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
         }
       ]
     },
@@ -69,7 +122,12 @@
       "target": 3,
       "target_date": "2026-12-04",
       "decision": "Falls two weeks in a row: we pause new promotion and fix the tools students are leaving (our Peloton workouts-per-subscription number).",
-      "series": []
+      "series": [
+        {
+          "date": "2026-11-15",
+          "value": 6.0
+        }
+      ]
     },
     {
       "name": "Still active after 1 week",
@@ -79,7 +137,12 @@
       "target": 30,
       "target_date": "2026-12-04",
       "decision": "Below 15%: more promotion only fills a leaky bucket, so we spend the next week fixing the product instead of posting more.",
-      "series": []
+      "series": [
+        {
+          "date": "2026-11-29",
+          "value": 0.0
+        }
+      ]
     },
     {
       "name": "Still active after 4 weeks",

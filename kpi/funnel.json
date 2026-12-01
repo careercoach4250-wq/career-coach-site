@@ -1,10 +1,38 @@
 {
-  "updated": "2026-11-05",
-  "source": "Our tracker (QUERIES.md, query F1), saved daily as data/YYYY-MM-DD-tracker-funnel.csv",
+  "updated": "2026-12-01",
+  "source": "Our tracker (QUERIES.md, query F1 variant), saved as data/2026-12-01-tracker-funnel.csv",
   "rows": [
     {
       "source": "direct/unknown",
-      "visitors": 4,
+      "visitors": 42,
+      "signed_up": 0,
+      "active_this_week": 0,
+      "active_week_4": null
+    },
+    {
+      "source": "bing.com",
+      "visitors": 2,
+      "signed_up": 0,
+      "active_this_week": 0,
+      "active_week_4": null
+    },
+    {
+      "source": "chatgpt.com",
+      "visitors": 1,
+      "signed_up": 0,
+      "active_this_week": 0,
+      "active_week_4": null
+    },
+    {
+      "source": "m.facebook.com",
+      "visitors": 1,
+      "signed_up": 0,
+      "active_this_week": 0,
+      "active_week_4": null
+    },
+    {
+      "source": "mktg4250.pages.dev",
+      "visitors": 1,
       "signed_up": 0,
       "active_this_week": 0,
       "active_week_4": null
