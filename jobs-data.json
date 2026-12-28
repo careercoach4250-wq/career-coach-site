@@ -1,7 +1,827 @@
 {
-  "updatedAt": "2026-12-27T18:22:27.780Z",
+  "updatedAt": "2026-12-28T23:13:25.176Z",
   "source": "SimplifyJobs (github.com/SimplifyJobs) — Summer2026-Internships & New-Grad-Positions, community-maintained open datasets",
   "jobs": [
+    {
+      "id": "79c1fcb7-94ba-4581-b4ab-92c94108907d",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Crown Equipment Corporation",
+      "title": "Electronic Test Engineer",
+      "location": "New Bremen, OH",
+      "url": "https://us-careers.crown.com/job/New-Bremen-Electronic-Test-Engineer-OH-45869/1460782400/?ats=successfactors",
+      "posted": "2026-12-28T20:20:15.000Z"
+    },
+    {
+      "id": "53a3abbb-973b-4c68-bec0-5d48bbc88249",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Crown Equipment Corporation",
+      "title": "Data Services Analyst Co-op",
+      "location": "New Bremen, OH",
+      "url": "https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors",
+      "posted": "2026-12-28T20:20:14.000Z"
+    },
+    {
+      "id": "ed049106-2448-42c9-8735-278ce901b79e",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Murata Americas",
+      "title": "RFIC Design Intern",
+      "location": "San Diego, CA",
+      "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors",
+      "posted": "2026-12-28T20:15:42.000Z"
+    },
+    {
+      "id": "4359ea68-0af1-42ba-a179-8195a0d5df76",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Murata Americas",
+      "title": "Analog Design Intern",
+      "location": "San Diego, CA",
+      "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors",
+      "posted": "2026-12-28T20:15:39.000Z"
+    },
+    {
+      "id": "e2c45910-9670-4755-a59f-d9754691aba3",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Murata Americas",
+      "title": "RFIC Design Intern",
+      "location": "San Diego, CA",
+      "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors",
+      "posted": "2026-12-28T20:15:38.000Z"
+    },
+    {
+      "id": "db88cccc-575c-4a94-8c5e-1bdde853f3d9",
+      "type": "Internship",
+      "category": "Software",
+      "company": "Murata Americas",
+      "title": "Test Engineering Software Development Intern",
+      "location": "Nashua, NH",
+      "url": "https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors",
+      "posted": "2026-12-28T20:15:38.000Z"
+    },
+    {
+      "id": "5adf7916-e5d6-4d07-a815-f6619293108d",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Murata Americas",
+      "title": "Analog Mixed-Signal ASIC Automation/Characterization Intern",
+      "location": "Austin, TX",
+      "url": "https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors",
+      "posted": "2026-12-28T20:15:38.000Z"
+    },
+    {
+      "id": "baadc913-aec1-4e26-9cc5-d57349ef7a6c",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Murata Americas",
+      "title": "Intern – Radio Frequency Integrated Circuit Design Validation and Characterization",
+      "location": "Arlington Heights, IL",
+      "url": "https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors",
+      "posted": "2026-12-28T20:15:36.000Z"
+    },
+    {
+      "id": "d63f424a-0033-4f87-8fde-0ff1b96a284f",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "IBM",
+      "title": "Hardware Developer Intern",
+      "location": "Tucson, AZ",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928",
+      "posted": "2026-12-28T20:13:10.000Z"
+    },
+    {
+      "id": "fb646042-7362-4176-8adb-17d15c288a2d",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "Fiery",
+      "title": "Software Engineer",
+      "location": "Fremont, CA",
+      "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors",
+      "posted": "2026-12-28T20:12:12.000Z"
+    },
+    {
+      "id": "28e7bf27-d47c-4132-b708-f015ed141d31",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "Fiery",
+      "title": "Software Engineer - Color, RIP & Imaging",
+      "location": "Fremont, CA",
+      "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors",
+      "posted": "2026-12-28T20:12:12.000Z"
+    },
+    {
+      "id": "b524ef8e-db19-4a85-9574-2e9f3705995c",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Southern Glazer's Wine & Spirits",
+      "title": "NextGen OneTech Program - AI & Data",
+      "location": "Miami, FL",
+      "url": "https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors",
+      "posted": "2026-12-28T20:10:55.000Z"
+    },
+    {
+      "id": "cff827db-c77c-4f69-a4ea-29e3a631ed4a",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "J. Wagner",
+      "title": "Analytics and AI Intern",
+      "location": "Plymouth, MN",
+      "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
+      "posted": "2026-12-28T20:10:22.000Z"
+    },
+    {
+      "id": "58eb2f8b-3f7f-44e5-af9a-4e69afc5e78f",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Oak Ridge National Laboratory",
+      "title": "Metadata Analyst - Associate",
+      "location": "Oak Ridge, TN",
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors",
+      "posted": "2026-12-28T20:06:09.000Z"
+    },
+    {
+      "id": "4f6e5f07-6ee0-4378-a31a-3beb2319626b",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "WEC Energy Group",
+      "title": "GIS and Survey Mapping Intern",
+      "location": "Green Bay, WI",
+      "url": "https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors",
+      "posted": "2026-12-28T20:00:51.000Z"
+    },
+    {
+      "id": "fe944e44-eb40-4aa7-8473-0694b32742bf",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Westwood",
+      "title": "LiDAR Technician",
+      "location": "Scottsdale, AZ",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757669",
+      "posted": "2026-12-28T19:58:28.000Z"
+    },
+    {
+      "id": "8e5cbd66-0742-4eb5-a838-1a09e52beb15",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Westwood",
+      "title": "LiDAR Technician",
+      "location": "Charlotte, NC",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756988",
+      "posted": "2026-12-28T19:58:20.000Z"
+    },
+    {
+      "id": "5c787510-95a1-4cd2-aece-2b13e83acdc5",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Herschend",
+      "title": "Insights & Analytics Intern",
+      "location": "Peachtree Corners, GA",
+      "url": "https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312",
+      "posted": "2026-12-28T19:58:07.000Z"
+    },
+    {
+      "id": "9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Redmond, WA",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+      "posted": "2026-12-28T19:55:54.000Z"
+    },
+    {
+      "id": "84b3215a-0960-400c-bb6a-385c23a267c2",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Knights of Columbus",
+      "title": "Data Analytics & AI Intern",
+      "location": "New Haven, CT",
+      "url": "https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors",
+      "posted": "2026-12-28T19:55:08.000Z"
+    },
+    {
+      "id": "2677633c-24fb-43c4-9f05-cb565f10fa7b",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Applications Engineer Intern",
+      "location": "Warwick, RI",
+      "url": "https://infineon.eightfold.ai/careers/job/563808970287558",
+      "posted": "2026-12-28T19:48:24.000Z"
+    },
+    {
+      "id": "40597e39-ee1d-4521-b9d2-213743ef0d3e",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "PDK Engineer Intern",
+      "location": "Lexington, KY",
+      "url": "https://infineon.eightfold.ai/careers/job/563808971999082",
+      "posted": "2026-12-28T19:48:15.000Z"
+    },
+    {
+      "id": "f214d744-acbb-41db-b402-c77bc565e021",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Graduate Unit Test Engineer",
+      "location": "Leominster, MA",
+      "url": "https://infineon.eightfold.ai/careers/job/563808971993995",
+      "posted": "2026-12-28T19:48:14.000Z"
+    },
+    {
+      "id": "3bb113dc-b41f-4650-9c9c-81466984f04a",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Amazon",
+      "title": "Economics Apprentice - Amazon Economics",
+      "location": "Seattle, WA",
+      "url": "https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics",
+      "posted": "2026-12-28T19:47:59.000Z"
+    },
+    {
+      "id": "597c4e81-e480-4fc7-94d7-cbe637491a26",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Graduate Radiation Test Engineer",
+      "location": "Leominster, MA",
+      "url": "https://infineon.eightfold.ai/careers/job/563808972103694",
+      "posted": "2026-12-28T19:47:54.000Z"
+    },
+    {
+      "id": "d65b9e27-a9e8-4a2f-b3ec-f7d5964b7a69",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Analog Design Intern",
+      "location": "Austin, TX",
+      "url": "https://infineon.eightfold.ai/careers/job/563808972303150",
+      "posted": "2026-12-28T19:47:49.000Z"
+    },
+    {
+      "id": "5398ad5e-ae2b-4d78-8d5d-3be32afb909e",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Senior Engineer Digital Design New Grad",
+      "location": "San Jose, CA",
+      "url": "https://infineon.eightfold.ai/careers/job/563808972366951",
+      "posted": "2026-12-28T19:47:48.000Z"
+    },
+    {
+      "id": "17c22624-ef00-425d-9d92-9c5585ec7cd6",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Graduate Digital Design Engineer",
+      "location": "San Jose, CA",
+      "url": "https://infineon.eightfold.ai/careers/job/563808972366947",
+      "posted": "2026-12-28T19:47:45.000Z"
+    },
+    {
+      "id": "9de94334-cacd-40af-acf9-1955cd6f963b",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Senior Engineer Digital IC Design",
+      "location": "San Jose, CA",
+      "url": "https://infineon.eightfold.ai/careers/job/563808961561769",
+      "posted": "2026-12-28T19:47:00.000Z"
+    },
+    {
+      "id": "7e89cc0d-5365-4f39-ae74-e8af5d7d50b1",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Infineon Technologies",
+      "title": "Graduate Test Development Engineer",
+      "location": "Leominster, MA",
+      "url": "https://infineon.eightfold.ai/careers/job/563808972414360",
+      "posted": "2026-12-28T19:47:00.000Z"
+    },
+    {
+      "id": "5080c6b2-679f-497b-9f76-8bdd45f15aaf",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Cintas",
+      "title": "Data Analytics Intern",
+      "location": "Mason, OH",
+      "url": "https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors",
+      "posted": "2026-12-28T19:46:22.000Z"
+    },
+    {
+      "id": "de191b7b-6642-4f16-ac0e-dcb5dd6b55cf",
+      "type": "Internship",
+      "category": "Software",
+      "company": "Miller Industries, LLC",
+      "title": "Software Development Intern",
+      "location": "Fenton, MI",
+      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f",
+      "posted": "2026-12-28T19:46:18.000Z"
+    },
+    {
+      "id": "3e805774-7e12-4e9a-88a3-48c7c1b8acd7",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Texas Health and Human Services",
+      "title": "Reimbursement Analyst 1",
+      "location": "Austin, TX",
+      "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors",
+      "posted": "2026-12-28T19:42:08.000Z"
+    },
+    {
+      "id": "1cf65dd6-d5bc-47ea-a7b2-3b4095ae33e6",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Texas Health and Human Services",
+      "title": "Quality Assurance Specialist",
+      "location": "Austin, TX",
+      "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors",
+      "posted": "2026-12-28T19:42:03.000Z"
+    },
+    {
+      "id": "50ac592a-c742-4a9f-b98a-cdae892bdfd4",
+      "type": "Internship",
+      "category": "Software",
+      "company": "Keurig Dr Pepper",
+      "title": "Mobile App Development Co-op - Mobile App Development, Information Technology",
+      "location": "Burlington, MA",
+      "url": "https://kdrp.eightfold.ai/careers/job/1305713747044",
+      "posted": "2026-12-28T19:37:02.000Z"
+    },
+    {
+      "id": "0d9ccc1c-c768-41f1-bd2e-0198ea98afd5",
+      "type": "Internship",
+      "category": "Software",
+      "company": "Keurig Dr Pepper",
+      "title": "Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology",
+      "location": "Burlington, MA",
+      "url": "https://kdrp.eightfold.ai/careers/job/1305713746420",
+      "posted": "2026-12-28T19:37:01.000Z"
+    },
+    {
+      "id": "47bd67f8-9b9b-4dba-824e-4db253b33b87",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Gallo",
+      "title": "Geospatial Data Science Intern",
+      "location": "Modesto, CA",
+      "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
+      "posted": "2026-12-28T19:33:40.000Z"
+    },
+    {
+      "id": "e7dc5882-85aa-417e-ba50-a01d9a728ab7",
+      "type": "Internship",
+      "category": "Product",
+      "company": "Apex Tool Group",
+      "title": "Product Management Intern",
+      "location": "Hunt Valley, Cockeysville, MD",
+      "url": "https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors",
+      "posted": "2026-12-28T19:26:09.000Z"
+    },
+    {
+      "id": "69f0c12c-4393-4851-9504-8919becb47e3",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Leonardo DRS",
+      "title": "Product Engineer New Grad",
+      "location": "Dallas, TX",
+      "url": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors",
+      "posted": "2026-12-28T19:20:56.000Z"
+    },
+    {
+      "id": "199c0b7f-1164-4aeb-9327-16c093b1dabf",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Leonardo DRS",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Goleta, CA",
+      "url": "https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors",
+      "posted": "2026-12-28T19:20:53.000Z"
+    },
+    {
+      "id": "2579978c-a69a-470a-b051-122660172107",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Leonardo DRS",
+      "title": "Product Engineer",
+      "location": "Dallas, TX",
+      "url": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors",
+      "posted": "2026-12-28T19:20:51.000Z"
+    },
+    {
+      "id": "06cd5099-948e-497f-972b-3bb118fe078a",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Leonardo DRS",
+      "title": "Test Engineer 1 New Grad",
+      "location": "Danbury, CT",
+      "url": "https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors",
+      "posted": "2026-12-28T19:20:48.000Z"
+    },
+    {
+      "id": "31d91250-a356-4fc3-ac3e-e09052e0d112",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "Leonardo DRS",
+      "title": "Software Engineer 1/2 - Radar Software",
+      "location": "Germantown, MD",
+      "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors",
+      "posted": "2026-12-28T19:20:48.000Z"
+    },
+    {
+      "id": "d2ab195f-008f-4726-96bb-007b789d46bf",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Grupo Bimbo",
+      "title": "Marketing Analyst",
+      "location": "Irving, TX",
+      "url": "https://grupobimbo.eightfold.ai/careers/job/790319851002",
+      "posted": "2026-12-28T19:19:00.000Z"
+    },
+    {
+      "id": "e29d9cc2-dd73-440d-af3d-db7104fc6e3b",
+      "type": "Internship",
+      "category": "Software",
+      "company": "Brightstar Lottery",
+      "title": "AI & Automation Analyst Intern",
+      "location": "Providence, RI",
+      "url": "https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors",
+      "posted": "2026-12-28T19:15:30.000Z"
+    },
+    {
+      "id": "9d9abf7d-5b13-4e95-b646-da3dcce296c3",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "MTSI",
+      "title": "Software Engineer",
+      "location": "Annapolis Junction, MD",
+      "url": "https://mtsi-va.eightfold.ai/careers/job/1133916401127",
+      "posted": "2026-12-28T19:10:43.000Z"
+    },
+    {
+      "id": "e989dc62-f94f-47a8-822d-3e2b95a23e54",
+      "type": "New Grad",
+      "category": "Product",
+      "company": "NIKSUN",
+      "title": "Junior Engineer, Product Management",
+      "location": "Princeton, NJ",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207477132141_4&requisitionId=9207477132141_4",
+      "posted": "2026-12-28T19:10:34.000Z"
+    },
+    {
+      "id": "b8af33ca-8b39-4890-8edf-8aa1f5463521",
+      "type": "Internship",
+      "category": "Software",
+      "company": "NorthPoint Development",
+      "title": "Software Engineer Intern",
+      "location": "Kansas City, MO",
+      "url": "https://northpoint.clearcompany.com/careers/jobs/e4308b39-9076-8167-8524-d03a47194905/apply",
+      "posted": "2026-12-28T19:06:27.000Z"
+    },
+    {
+      "id": "233d4b13-1b2f-45fb-af4d-07a5fe14a3b0",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Ingersoll Rand",
+      "title": "Power Tools and Lifting Engineering Intern",
+      "location": "Hampton, NJ",
+      "url": "https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors",
+      "posted": "2026-12-28T19:05:34.000Z"
+    },
+    {
+      "id": "cc1e216b-6cbf-46c9-a743-a88ef981240e",
+      "type": "Internship",
+      "category": "Software",
+      "company": "Ingersoll Rand",
+      "title": "AI SAP Center of Excellence Intern",
+      "location": "Davidson, NC",
+      "url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors",
+      "posted": "2026-12-28T19:05:28.000Z"
+    },
+    {
+      "id": "7d6e37d9-db35-4019-b9be-f9178bd3b1c4",
+      "type": "Internship",
+      "category": "Software",
+      "company": "RWE",
+      "title": "AI Engineer Intern",
+      "location": "Austin, TX; Chicago, IL",
+      "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+      "posted": "2026-12-28T19:04:27.000Z"
+    },
+    {
+      "id": "4869176a-d3d4-400f-a977-81197a138bcb",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "New Eagle",
+      "title": "Hardware Test Engineer",
+      "location": "Ann Arbor, MI",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1",
+      "posted": "2026-12-28T15:57:26.000Z"
+    },
+    {
+      "id": "ae9ad977-6a24-4748-bc42-0bcdc92e6acc",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "KiddeFenwal",
+      "title": "Embedded Software Engineering Co-op Intern",
+      "location": "Ashland, MA",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44",
+      "posted": "2026-12-28T15:39:12.000Z"
+    },
+    {
+      "id": "2df91eea-7567-4b27-ac2a-61cdf8a9a8e0",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Spectral AI",
+      "title": "Hardware Engineering Intern",
+      "location": "Dallas, TX",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6",
+      "posted": "2026-12-28T15:38:55.000Z"
+    },
+    {
+      "id": "06f6ab34-4451-4885-8d5e-f5cc6e1cb461",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "The Opportunity Network",
+      "title": "Graduate Intern - Partnerships Data and Evaluation",
+      "location": "Remote in USA",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3",
+      "posted": "2026-12-28T15:18:30.000Z"
+    },
+    {
+      "id": "fcf8c020-5064-42ee-86a2-be3fad6d027a",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Ball",
+      "title": "Sustainability Engineer Intern",
+      "location": "Westminster, CO",
+      "url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+      "posted": "2026-12-28T10:54:49.000Z"
+    },
+    {
+      "id": "052185ba-4b96-4d6c-9c03-210134fddb0a",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Milwaukee Bucks",
+      "title": "Research and Insights Intern",
+      "location": "Milwaukee, WI",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1",
+      "posted": "2026-12-28T00:19:31.000Z"
+    },
+    {
+      "id": "559ad78d-1a15-4a24-a691-124b434752c0",
+      "type": "New Grad",
+      "category": "Product",
+      "company": "Petmate",
+      "title": "Associate Product Manager - Consumer Goods",
+      "location": "Arlington, TX",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1",
+      "posted": "2026-12-28T00:03:48.000Z"
+    },
+    {
+      "id": "6ecba1a4-9733-44ea-bd64-71dd9da7de91",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Teledyne",
+      "title": "College Intern - Technical",
+      "location": "Woodridge, IL",
+      "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433",
+      "posted": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "a7276a46-d7be-4786-9fa1-401e6138934b",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "AriensCo",
+      "title": "Data Scientist Intern",
+      "location": "United States",
+      "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360",
+      "posted": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "2353a450-46b0-4ac0-b8ae-8c070ab4d853",
+      "type": "Internship",
+      "category": "Product",
+      "company": "AriensCo",
+      "title": "Product Management Intern",
+      "location": "Brillion, WI",
+      "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353",
+      "posted": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "aafd2d2c-a77d-4a5b-aa99-8551c5adf077",
+      "type": "Internship",
+      "category": "Software",
+      "company": "CoxHealth",
+      "title": "General Intern - IT Software Engineer",
+      "location": "Springfield, MO",
+      "url": "https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1",
+      "posted": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "a5683c1d-d97d-42eb-975b-5da70cb8f437",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Amentum",
+      "title": "Component Lab Computer Engineer",
+      "location": "Crane, IN",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234",
+      "posted": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "0b4e8ed3-329f-4900-a4f7-c43edf6ab08e",
+      "type": "New Grad",
+      "category": "Product",
+      "company": "Tacony",
+      "title": "Associate Product Manager",
+      "location": "Fenton, MO",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94",
+      "posted": "2026-12-27T23:57:45.000Z"
+    },
+    {
+      "id": "69111ce7-003b-471b-ac27-5daf3fcce344",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "NIKSUN",
+      "title": "Junior Engineer - Products, Python",
+      "location": "Princeton, NJ",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
+      "posted": "2026-12-27T23:52:59.000Z"
+    },
+    {
+      "id": "3035bb7a-a69e-4f16-b82f-d199f18e4d59",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "NIKSUN",
+      "title": "Senior Engineer Product Platform Hardware",
+      "location": "Princeton, NJ",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1",
+      "posted": "2026-12-27T23:52:58.000Z"
+    },
+    {
+      "id": "f286d4ad-8c70-4786-a938-e304284f3b9b",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "RouteOne",
+      "title": "Business Intelligence Intern",
+      "location": "Farmington Hills, MI",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1",
+      "posted": "2026-12-27T23:51:39.000Z"
+    },
+    {
+      "id": "1019488b-b98c-449c-b169-9ebcc6a1d9c5",
+      "type": "Internship",
+      "category": "Software",
+      "company": "RouteOne",
+      "title": "Software Engineer Intern - Java",
+      "location": "Farmington Hills, MI",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+      "posted": "2026-12-27T23:51:39.000Z"
+    },
+    {
+      "id": "0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
+      "type": "Internship",
+      "category": "Software",
+      "company": "RouteOne",
+      "title": "Software Engineer Intern",
+      "location": "Farmington Hills, MI",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+      "posted": "2026-12-27T23:51:39.000Z"
+    },
+    {
+      "id": "26fbfec7-c9e7-41b6-b2ae-a82a58c7fc92",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "TransTech Group",
+      "title": "Business Data Analyst Intern - AI & Fabric",
+      "location": "Chagrin Falls, OH",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1",
+      "posted": "2026-12-27T23:47:59.000Z"
+    },
+    {
+      "id": "64ac7dd6-2579-4c8b-a5dc-991753a57fca",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Toyota Automated Logistics",
+      "title": "Software Developer",
+      "location": "Noblesville, IN",
+      "url": "https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500",
+      "posted": "2026-12-27T23:46:57.000Z"
+    },
+    {
+      "id": "feeffa07-f0ca-4e5e-b96f-c807a6f78f74",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "Advantest",
+      "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+      "location": "San Jose, CA",
+      "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+      "posted": "2026-12-27T23:40:18.000Z"
+    },
+    {
+      "id": "39d03917-39fc-4ab6-925c-389c446b01ec",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Advantest",
+      "title": "Entry-Level Application Engineer - Semiconductor Test",
+      "location": "San Jose, CA",
+      "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236529100",
+      "posted": "2026-12-27T23:40:17.000Z"
+    },
+    {
+      "id": "5f03d209-17b9-4faa-80c1-bfa0abab06c7",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Advantest",
+      "title": "Electrical Engineer Intern",
+      "location": "San Jose, CA",
+      "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+      "posted": "2026-12-27T23:40:13.000Z"
+    },
+    {
+      "id": "f82cf093-2110-4a0c-8316-bce6662b77de",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Associated",
+      "title": "Lifecycle Analyst Intern",
+      "location": "Hanover Park, IL",
+      "url": "https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106",
+      "posted": "2026-12-27T23:36:35.000Z"
+    },
+    {
+      "id": "529ac514-7af5-411a-adbe-302634e3d4d6",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Seminole Electric Cooperative",
+      "title": "Load Forecasting Co-op",
+      "location": "Tampa, FL",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1",
+      "posted": "2026-12-27T23:36:30.000Z"
+    },
+    {
+      "id": "a608baba-5b05-435d-8b46-c39ff80b3ee0",
+      "type": "Internship",
+      "category": "Hardware",
+      "company": "Simmonds Precision Products",
+      "title": "Software Engineer Co-op",
+      "location": "Vergennes, VT",
+      "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+      "posted": "2026-12-27T23:35:11.000Z"
+    },
+    {
+      "id": "c2791fe4-86ce-49a0-bf10-22f6b2324d23",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Beech-Nut Nutrition Company",
+      "title": "Category and Business Analytics Intern - Sales",
+      "location": "Amsterdam, NY",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+      "posted": "2026-12-27T23:22:06.000Z"
+    },
+    {
+      "id": "3a810549-2123-4c4a-9f29-c86db72555c2",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Beech-Nut Nutrition Company",
+      "title": "Engineering Co-op",
+      "location": "Amsterdam, NY",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8",
+      "posted": "2026-12-27T23:22:06.000Z"
+    },
+    {
+      "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "OceanFirst Bank",
+      "title": "Department Intern - Data and Engineering",
+      "location": "Red Bank, NJ",
+      "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+      "posted": "2026-12-27T23:16:20.000Z"
+    },
+    {
+      "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "OceanFirst Bank",
+      "title": "Data and Engineering Intern - Data and Engineering",
+      "location": "Red Bank, NJ",
+      "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+      "posted": "2026-12-27T23:16:19.000Z"
+    },
+    {
+      "id": "e3ed02a8-1fa4-49c8-a5ef-5a4beeb7eaf3",
+      "type": "Internship",
+      "category": "AI/ML/Data",
+      "company": "Geronimo Power",
+      "title": "Meteorology Performance Analysis Intern",
+      "location": "Bloomington, MN",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1",
+      "posted": "2026-12-27T23:14:58.000Z"
+    },
     {
       "id": "fc11b1ba-e30d-40df-98fc-5e93802147b0",
       "type": "New Grad",
@@ -271,16 +1091,6 @@
       "location": "Tonawanda, NY",
       "url": "https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde",
       "posted": "2026-12-26T16:12:00.000Z"
-    },
-    {
-      "id": "a80253a1-b48f-444f-8738-ec15667b4902",
-      "type": "Internship",
-      "category": "Software",
-      "company": "NorthPoint Development",
-      "title": "Software Engineer Intern",
-      "location": "Kansas City, MO",
-      "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
-      "posted": "2026-12-26T16:01:45.000Z"
     },
     {
       "id": "3202d339-5750-4f17-849b-9f9bca3bcd8c",
@@ -561,16 +1371,6 @@
       "location": "North Reading, MA",
       "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors",
       "posted": "2026-12-26T15:21:28.000Z"
-    },
-    {
-      "id": "eb9cd931-69f3-4147-a039-4c1289ac8eb3",
-      "type": "Internship",
-      "category": "Software",
-      "company": "Electronic Theatre Controls (ETC)",
-      "title": "Software Engineer Intern",
-      "location": "Middleton, WI",
-      "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
-      "posted": "2026-12-26T15:20:49.000Z"
     },
     {
       "id": "ab1941a7-5cc9-452c-9b0e-0aee75d0eb67",
@@ -870,16 +1670,6 @@
       "title": "Product Engineer 1 - RF/Microwave Module Products",
       "location": "Nashua, NH",
       "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech",
-      "posted": "2026-12-26T11:22:19.000Z"
-    },
-    {
-      "id": "54bc8d6d-379d-4fa0-b179-4376f9bafa46",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "MACOM",
-      "title": "Product Engineer - RF/MMIC",
-      "location": "Lowell, MA",
-      "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech",
       "posted": "2026-12-26T11:22:19.000Z"
     },
     {
@@ -1463,36 +2253,6 @@
       "posted": "2026-12-26T10:39:34.000Z"
     },
     {
-      "id": "8dfb35f9-4dc3-450a-b656-02bf9eaa0a4b",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Arrow Senior Living",
-      "title": "Analytics Intern",
-      "location": "St Charles, MO",
-      "url": "https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false",
-      "posted": "2026-12-26T10:36:33.000Z"
-    },
-    {
-      "id": "853a3c04-bfe4-4ad8-80f2-1dbaccda3fcd",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "Lam Research",
-      "title": "Process Engineer 2",
-      "location": "Tualatin, OR",
-      "url": "https://opportunities.lamresearch.com/job/Tualatin-Process-Engineer-2-OR-97062/1430408000/?ats=successfactors",
-      "posted": "2026-12-26T10:36:06.000Z"
-    },
-    {
-      "id": "eec52ed2-0e7d-4946-93e1-14fe3bb2fff5",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Lam Research",
-      "title": "Engineering Technician 4",
-      "location": "Tualatin, OR",
-      "url": "https://opportunities.lamresearch.com/job/Tualatin-Engineering-Technician-4-OR-97062/1453273200/?ats=successfactors",
-      "posted": "2026-12-26T10:36:01.000Z"
-    },
-    {
       "id": "4661446f-2014-4964-aaa3-c8a60024d7c9",
       "type": "Internship",
       "category": "AI/ML/Data",
@@ -1800,16 +2560,6 @@
       "title": "Data Transformation Intern",
       "location": "Houston, TX",
       "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
-      "posted": "2026-12-26T10:16:53.000Z"
-    },
-    {
-      "id": "1b762872-ce53-47b9-a032-b549472eabfa",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "ENGIE",
-      "title": "Data Analyst 1",
-      "location": "Iowa City, IA",
-      "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors",
       "posted": "2026-12-26T10:16:53.000Z"
     },
     {
@@ -3193,16 +3943,6 @@
       "posted": "2026-12-25T15:42:43.000Z"
     },
     {
-      "id": "5c2594d9-d523-48e4-908b-598df09eaeac",
-      "type": "Internship",
-      "category": "Software",
-      "company": "IBM",
-      "title": "Quantum Control Distributed Runtime Intern",
-      "location": "Cambridge, MA; Yorktown Heights, NY",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
-      "posted": "2026-12-25T15:42:40.000Z"
-    },
-    {
       "id": "6971d524-7d9e-4185-b786-f7f697366c90",
       "type": "Internship",
       "category": "Software",
@@ -4193,16 +4933,6 @@
       "posted": "2026-12-23T15:43:17.000Z"
     },
     {
-      "id": "7000d1c2-04f0-43d2-937f-4bc88f9e958d",
-      "type": "Internship",
-      "category": "Software",
-      "company": "CACI",
-      "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-      "location": "Danbury, CT",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
-      "posted": "2026-12-23T15:36:12.000Z"
-    },
-    {
       "id": "02199b52-2244-4984-99a7-6c52a7bae5c3",
       "type": "Internship",
       "category": "Quant",
@@ -4270,16 +5000,6 @@
       "title": "Software Engineer Intern",
       "location": "Minneapolis, MN",
       "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-      "posted": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "id": "f6792dea-a439-40a4-aa08-d61abb2e9288",
-      "type": "Internship",
-      "category": "Software",
-      "company": "Viavi Solutions",
-      "title": "Software Engineering Co-op",
-      "location": "Bothell, WA",
-      "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457",
       "posted": "2026-12-23T00:00:00.000Z"
     },
     {
@@ -4510,16 +5230,6 @@
       "title": "Software Engineer 1",
       "location": "Birmingham, AL",
       "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860",
-      "posted": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "id": "e80e6f22-7750-46f3-b9ac-e060d2647519",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "Frost",
-      "title": "Software Engineer 1 - Financial Crimes",
-      "location": "Houston, TX; Austin, TX; Dallas, TX; San Antonio, TX; Fort Worth, TX",
-      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568",
       "posted": "2026-12-23T00:00:00.000Z"
     },
     {
@@ -5143,16 +5853,6 @@
       "posted": "2026-12-22T00:00:00.000Z"
     },
     {
-      "id": "d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "NVIDIA",
-      "title": "Software Engineer New Grad - Full Stack",
-      "location": "United States",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
-      "posted": "2026-12-22T00:00:00.000Z"
-    },
-    {
       "id": "b149d489-dd14-464b-8780-d1906992e426",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -5580,16 +6280,6 @@
       "title": "Risk Model Development Intern",
       "location": "Boston, MA",
       "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
-      "posted": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Callaway Golf",
-      "title": "Artificial Intelligence Intern",
-      "location": "Carlsbad, CA",
-      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
       "posted": "2026-12-21T00:00:00.000Z"
     },
     {
@@ -6133,16 +6823,6 @@
       "posted": "2026-12-18T23:52:54.000Z"
     },
     {
-      "id": "54b21254-9142-4483-9c6d-a0186697bf7f",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "Jack Henry",
-      "title": "Software Engineer Early Career",
-      "location": "Monett, MO; Springfield, MO",
-      "url": "https://jackhenry.avature.net/careers/JobDetail/17462",
-      "posted": "2026-12-18T23:41:17.000Z"
-    },
-    {
       "id": "51d48261-01f8-4ec1-86ff-726615139a8c",
       "type": "Internship",
       "category": "Software",
@@ -6201,16 +6881,6 @@
       "location": "Santa Clara, CA",
       "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
       "posted": "2026-12-18T22:29:08.000Z"
-    },
-    {
-      "id": "b23efabf-f150-4c69-9683-c456712a00c0",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "DensityAI",
-      "title": "Technical Intern",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/densityai/jobs/4435621009",
-      "posted": "2026-12-18T21:11:41.000Z"
     },
     {
       "id": "50163875-710f-4175-b51e-5913f6b1a425",
@@ -6693,26 +7363,6 @@
       "posted": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "343de1ba-e106-4e1f-abba-f593e61b4a7e",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Learfield",
-      "title": "Partner Intelligence Intern",
-      "location": "Dallas, TX",
-      "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1",
-      "posted": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "fbb66c28-510c-4fd7-8b33-73f6d61839ad",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "SIDEARM Sports",
-      "title": "Partner Intelligence Intern",
-      "location": "Dallas, TX",
-      "url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680",
-      "posted": "2026-12-18T00:00:00.000Z"
-    },
-    {
       "id": "be8e45d9-c138-4be0-a22a-6742391ff4eb",
       "type": "Internship",
       "category": "Hardware",
@@ -6720,16 +7370,6 @@
       "title": "Student Assistant Intern - High-Frequency ASIC Design",
       "location": "Upton, Brookhaven, NY",
       "url": "https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849",
-      "posted": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "65a0d4c0-4089-4637-8174-d95fc4813de1",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Envita Solutions",
-      "title": "Data Analyst Intern - Operations",
-      "location": "United States",
-      "url": "https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938",
       "posted": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -6780,16 +7420,6 @@
       "title": "Sales Capabilities Data Analyst Intern",
       "location": "Boston, MA",
       "url": "https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1",
-      "posted": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "57cc8a1b-b03b-4434-a85d-ea4519640146",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Learfield Amplify",
-      "title": "Marketing Data & Analyst Intern",
-      "location": "Irvine, CA",
-      "url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
       "posted": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -6970,6 +7600,16 @@
       "title": "Associate Forward Deployed Engineer",
       "location": "Houston, TX",
       "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+      "posted": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "e10641b6-2287-447f-873a-9d249492cc1b",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Rosendin",
+      "title": "Pursuits Data Analyst",
+      "location": "Pflugerville, TX; Sterling, VA; Anaheim, CA",
+      "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621",
       "posted": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -7351,16 +7991,6 @@
       "location": "Chicago, IL",
       "url": "https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply",
       "posted": "2026-12-17T15:22:44.000Z"
-    },
-    {
-      "id": "982b1685-1a9e-499f-9fcf-11149f9625c6",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Vertiv",
-      "title": "AI Intern",
-      "location": "Westerville, OH; Fort Lauderdale, FL; Huntsville, AL",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
-      "posted": "2026-12-17T15:19:47.000Z"
     },
     {
       "id": "3b85ef6c-bdd6-4045-8757-4e2db91fdac4",
@@ -7793,16 +8423,6 @@
       "posted": "2026-12-16T20:03:29.000Z"
     },
     {
-      "id": "9a819415-9ae8-48b6-9f55-a2e29f9b264c",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Barracuda Networks",
-      "title": "Data Engineer Intern",
-      "location": "Campbell, CA",
-      "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
-      "posted": "2026-12-16T19:57:15.000Z"
-    },
-    {
       "id": "0bcd1553-be4e-462f-af10-239ed6c8ebe9",
       "type": "Internship",
       "category": "AI/ML/Data",
@@ -7831,16 +8451,6 @@
       "location": "San Jose, CA",
       "url": "https://lifeattiktok.com/search/7670281449669790005",
       "posted": "2026-12-16T19:30:36.000Z"
-    },
-    {
-      "id": "4c6b3b34-74f3-4c1a-96db-30b39473699a",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Salesforce",
-      "title": "Finance Intern - Finance Operations Associate",
-      "location": "Indianapolis, IN; Atlanta, GA",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
-      "posted": "2026-12-16T19:21:07.000Z"
     },
     {
       "id": "4505d272-ba8f-4e0d-b1f3-06704a46f1d4",
@@ -8411,16 +9021,6 @@
       "location": "North Chicago, IL",
       "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
       "posted": "2026-12-15T19:30:08.000Z"
-    },
-    {
-      "id": "92b3bffb-2270-4db0-a9c4-ee8ff0bbeadf",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "Future Technologies",
-      "title": "Junior Engineer/Analyst",
-      "location": "King George, VA",
-      "url": "https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US",
-      "posted": "2026-12-15T19:27:18.000Z"
     },
     {
       "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
@@ -9153,16 +9753,6 @@
       "posted": "2026-12-15T00:00:00.000Z"
     },
     {
-      "id": "3ecd1fd5-e454-4681-876b-6e50cca55275",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "Beth Israel Lahey Health",
-      "title": "Data Coordinator",
-      "location": "United States",
-      "url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1",
-      "posted": "2026-12-15T00:00:00.000Z"
-    },
-    {
       "id": "7ed7bca3-3d6c-44d6-bd28-12d919879834",
       "type": "New Grad",
       "category": "Software",
@@ -9221,6 +9811,16 @@
       "location": "San Diego, CA",
       "url": "https://qualcomm.eightfold.ai/careers/job/446722650952",
       "posted": "2026-12-14T23:55:00.000Z"
+    },
+    {
+      "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Pekin Insurance",
+      "title": "Data Engineer 1",
+      "location": "Pekin, IL",
+      "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
+      "posted": "2026-12-14T23:54:55.000Z"
     },
     {
       "id": "474935b8-5590-43d8-97af-6de0bdbec297",
@@ -9361,16 +9961,6 @@
       "location": "Solon, OH",
       "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505",
       "posted": "2026-12-14T23:06:07.000Z"
-    },
-    {
-      "id": "b8a54b88-9910-4166-a059-feed9edfad49",
-      "type": "Internship",
-      "category": "Software",
-      "company": "CoServ",
-      "title": "Software Engineer Intern",
-      "location": "Corinth, TX",
-      "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
-      "posted": "2026-12-14T23:06:04.000Z"
     },
     {
       "id": "e1f6f8c9-4d77-4b97-a0a2-793a9bc3ec75",
@@ -9753,6 +10343,16 @@
       "posted": "2026-12-14T00:00:00.000Z"
     },
     {
+      "id": "8130b2f7-b103-4c23-a883-a1b7756a898b",
+      "type": "New Grad",
+      "category": "AI/ML/Data",
+      "company": "Qnity",
+      "title": "AI Productivity and Engineering Specialist",
+      "location": "Wilmington, DE",
+      "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1",
+      "posted": "2026-12-14T00:00:00.000Z"
+    },
+    {
       "id": "b4195f5f-67cc-4b8a-bca5-de2a1b6981b3",
       "type": "New Grad",
       "category": "Hardware",
@@ -10103,6 +10703,16 @@
       "posted": "2026-12-11T15:49:25.000Z"
     },
     {
+      "id": "bebdbd38-d7a0-4bd8-8716-60e4301087d8",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "Emerson Electric",
+      "title": "Electrical Design Engineer",
+      "location": "Shakopee, MN",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015088",
+      "posted": "2026-12-11T15:41:00.000Z"
+    },
+    {
       "id": "a61c521f-3582-4b4f-a2f0-eea742a75834",
       "type": "Internship",
       "category": "AI/ML/Data",
@@ -10181,16 +10791,6 @@
       "location": "Valencia, Santa Clarita, CA",
       "url": "https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors",
       "posted": "2026-12-11T10:27:22.000Z"
-    },
-    {
-      "id": "77e65a94-151e-41d8-b704-d774a496fa6d",
-      "type": "Internship",
-      "category": "Software",
-      "company": "Atlas Copco Group",
-      "title": "Applications Engineer Intern - AI",
-      "location": "Houston, TX",
-      "url": "https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors",
-      "posted": "2026-12-11T10:18:19.000Z"
     },
     {
       "id": "984eb8f6-f7e8-45b5-a7cc-40cf8f0d68cc",
@@ -10420,16 +11020,6 @@
       "title": "Software Product Intern",
       "location": "Salt Lake City, UT",
       "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378",
-      "posted": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "id": "7b952c20-6bff-4c79-875a-285380a9c49a",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "CarMax",
-      "title": "Technology Intern",
-      "location": "Atlanta, GA",
-      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466",
       "posted": "2026-12-11T00:00:00.000Z"
     },
     {
@@ -11213,16 +11803,6 @@
       "posted": "2026-12-09T19:20:00.000Z"
     },
     {
-      "id": "9c558558-ee71-49f1-b2e6-a7f6cef769d1",
-      "type": "Internship",
-      "category": "Product",
-      "company": "Businessolver",
-      "title": "Product Manager Intern - Accounting Majors",
-      "location": "Remote in USA",
-      "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
-      "posted": "2026-12-09T18:22:41.000Z"
-    },
-    {
       "id": "3f20ccc1-67d1-495b-8542-c3d6aa2307a3",
       "type": "Internship",
       "category": "AI/ML/Data",
@@ -11813,6 +12393,16 @@
       "posted": "2026-12-08T19:46:39.000Z"
     },
     {
+      "id": "16d15172-a33e-465c-8d23-095d0910da42",
+      "type": "New Grad",
+      "category": "Software",
+      "company": "MetroStar",
+      "title": "Associate Software Engineer",
+      "location": "Reston, VA",
+      "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
+      "posted": "2026-12-08T19:44:23.000Z"
+    },
+    {
       "id": "047a78e5-b88c-4c90-8614-dd43ab6e23f6",
       "type": "New Grad",
       "category": "Software",
@@ -11923,16 +12513,6 @@
       "posted": "2026-12-08T14:57:00.000Z"
     },
     {
-      "id": "9c3d3213-3eba-47c4-9000-37fafadf40b9",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Innovative Defense Technologies",
-      "title": "AI Software Engineer Intern",
-      "location": "Mt Laurel Township, NJ; Arlington County, Arlington, VA",
-      "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
-      "posted": "2026-12-08T14:35:34.000Z"
-    },
-    {
       "id": "cf0ffcdf-1404-4677-ac98-934b4e5ad92e",
       "type": "Internship",
       "category": "Hardware",
@@ -11971,26 +12551,6 @@
       "location": "Houston, TX",
       "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply",
       "posted": "2026-12-08T10:07:52.000Z"
-    },
-    {
-      "id": "10063b99-41b9-490b-884e-d306b0ef0e04",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "City of Sheboygan",
-      "title": "GIS Intern",
-      "location": "Sheboygan, WI",
-      "url": "https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0",
-      "posted": "2026-12-08T06:00:00.000Z"
-    },
-    {
-      "id": "d2cf16d4-8893-4e05-b6d4-ae77f87d1900",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Samsung",
-      "title": "Generative AI Software Engineer Intern",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-      "posted": "2026-12-08T05:35:49.000Z"
     },
     {
       "id": "862e8f9c-50cc-44d1-a0b3-fff55b9f9046",
@@ -12063,16 +12623,6 @@
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
-      "id": "cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Marmon Holdings",
-      "title": "ERP Data Reporting Intern",
-      "location": "Chicago, IL",
-      "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
       "id": "bd306e49-f421-4641-bfb3-23ea37ddb4e4",
       "type": "Internship",
       "category": "Software",
@@ -12113,16 +12663,6 @@
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
-      "id": "3debc5b2-10a8-43ec-a80d-01284e512962",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Leidos",
-      "title": "Site Reliability Engineering Metrics Analyst Intern",
-      "location": "United States",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
       "id": "c16b9385-fef1-474f-9403-a11567dd9701",
       "type": "Internship",
       "category": "Hardware",
@@ -12130,26 +12670,6 @@
       "title": "Compute Electrical Engineer Co-op",
       "location": "Waltham, MA",
       "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "739ae24d-f265-4a6f-94a3-78e4e1ae573e",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Eversource Energy",
-      "title": "GIS Intern",
-      "location": "Springfield, MA",
-      "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "b06b44c1-8094-4f23-9c9d-e0e32d771e99",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Booz Allen",
-      "title": "Corporate Growth AI & Data Intelligence Intern",
-      "location": "McLean, VA",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911",
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
@@ -12173,16 +12693,6 @@
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
-      "id": "8ce759df-3cb0-40d4-b500-41dbd93e5a00",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "The Aerospace Corporation",
-      "title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
-      "location": "El Segundo, CA",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
       "id": "ccd409c8-bde0-4f95-9027-e15f55ea8e47",
       "type": "Internship",
       "category": "Software",
@@ -12190,16 +12700,6 @@
       "title": "AI Development Intern - Data Services",
       "location": "Chicago, IL",
       "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "2d3bc366-3d90-4883-b140-eb315b1d2186",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Marmon Holdings",
-      "title": "ERP Data Reporting Intern",
-      "location": "Chicago, IL",
-      "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462",
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
@@ -12343,16 +12843,6 @@
       "posted": "2026-12-07T23:38:33.000Z"
     },
     {
-      "id": "0e9cd5ef-0147-4731-9919-317abf013fb6",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "Bland & Associates",
-      "title": "Accounting & MIS Intern",
-      "location": "Omaha, NE",
-      "url": "https://blandandassociates.bamboohr.com/careers/86/",
-      "posted": "2026-12-07T23:33:44.000Z"
-    },
-    {
       "id": "b3494712-a43c-4332-988a-29ccb4df689d",
       "type": "Internship",
       "category": "Hardware",
@@ -12381,16 +12871,6 @@
       "location": "Chicago, IL",
       "url": "https://diraq-2022.careers.hibob.com/jobs/49e94227-6f4f-4d61-9156-08c97771eb29",
       "posted": "2026-12-07T21:40:40.000Z"
-    },
-    {
-      "id": "f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9",
-      "type": "Internship",
-      "category": "AI/ML/Data",
-      "company": "AbbVie",
-      "title": "RDQA External Partner Oversight Intern",
-      "location": "North Chicago, IL",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445",
-      "posted": "2026-12-07T21:28:24.000Z"
     },
     {
       "id": "03a80ed0-5e6f-4cef-becc-c4f0bf456077",
@@ -12891,16 +13371,6 @@
       "location": "Fort Collins, CO",
       "url": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors",
       "posted": "2026-12-04T16:01:05.000Z"
-    },
-    {
-      "id": "dfb016d7-5925-47f6-b2d3-3ee84f87e3e4",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "ASRC Federal",
-      "title": "Electronics Engineer",
-      "location": "Oklahoma City, OK",
-      "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32432",
-      "posted": "2026-12-04T05:00:00.000Z"
     },
     {
       "id": "9c29dbc8-cb0e-4206-8a66-5c62e2be5560",
@@ -13743,16 +14213,6 @@
       "posted": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "b44be16e-b3b2-479a-9bfe-64543a7474ca",
-      "type": "Internship",
-      "category": "Product",
-      "company": "Arch Capital Group",
-      "title": "Digital Product Management Intern",
-      "location": "Greensboro, NC",
-      "url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
-      "posted": "2026-12-02T00:00:00.000Z"
-    },
-    {
       "id": "0798511e-9b8f-44d0-8043-f3e51e70461c",
       "type": "Internship",
       "category": "Hardware",
@@ -14123,26 +14583,6 @@
       "posted": "2026-12-01T00:00:00.000Z"
     },
     {
-      "id": "f9374a81-c453-4166-bb17-943fd631a662",
-      "type": "Internship",
-      "category": "Product",
-      "company": "Trimble",
-      "title": "Product Management Intern",
-      "location": "Westminster, CO",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
-      "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "id": "3e046cae-e4a7-4f8c-a987-25789925a7f3",
-      "type": "Internship",
-      "category": "Product",
-      "company": "Trimble",
-      "title": "Product Management Intern",
-      "location": "Westminster, CO",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
-      "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
       "id": "daf99b0e-4371-462e-b53a-e14ed9293896",
       "type": "Internship",
       "category": "Software",
@@ -14470,26 +14910,6 @@
       "title": "Developer Intern",
       "location": "Dallas, TX",
       "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "id": "b3ecba47-0df2-4ed4-9de3-1ced40538176",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Trimble",
-      "title": "Firmware Engineer Intern",
-      "location": "Dayton, OH",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "id": "b244da04-58ed-497d-96ed-ffff5f6e430b",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Trimble",
-      "title": "Electrical Engineer Intern",
-      "location": "Dayton, OH",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162",
       "posted": "2026-11-30T00:00:00.000Z"
     },
     {
@@ -14843,16 +15263,6 @@
       "posted": "2026-11-25T23:03:12.000Z"
     },
     {
-      "id": "f6380356-be52-4669-b4db-bce898c49a61",
-      "type": "Internship",
-      "category": "Software",
-      "company": "IXL Learning",
-      "title": "Software Engineer Intern",
-      "location": "San Mateo, CA",
-      "url": "https://www.ixl.com/company/jobs?gh_jid=8963039002",
-      "posted": "2026-11-25T21:16:45.000Z"
-    },
-    {
       "id": "5cdf390b-512a-4085-bf21-d304481c9985",
       "type": "Internship",
       "category": "Product",
@@ -14903,26 +15313,6 @@
       "posted": "2026-11-25T17:14:19.000Z"
     },
     {
-      "id": "83aad2e6-dfbe-4f3a-9bb9-d31cbb28d460",
-      "type": "Internship",
-      "category": "Software",
-      "company": "SambaNova Systems",
-      "title": "ML Infrastructure Engineer Intern",
-      "location": "Austin, TX; San Jose, CA",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004",
-      "posted": "2026-11-25T17:04:03.000Z"
-    },
-    {
-      "id": "6a3dba3a-dcd5-4453-8c3d-f30d42332661",
-      "type": "Internship",
-      "category": "Software",
-      "company": "SambaNova Systems",
-      "title": "Compiler Engineer Intern",
-      "location": "Austin, TX; San Jose, CA",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004",
-      "posted": "2026-11-25T16:50:41.000Z"
-    },
-    {
       "id": "6d46bd97-4280-40ca-bd51-3faa2b539b99",
       "type": "Internship",
       "category": "Hardware",
@@ -14951,16 +15341,6 @@
       "location": "San Jose, CA",
       "url": "https://lifeattiktok.com/search/7710030288165996805",
       "posted": "2026-11-25T07:14:47.000Z"
-    },
-    {
-      "id": "0ac4d045-ae34-4b4e-a936-b96916afbe0a",
-      "type": "Internship",
-      "category": "Software",
-      "company": "Bandwidth",
-      "title": "Software Engineer Intern",
-      "location": "Raleigh, NC",
-      "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430",
-      "posted": "2026-11-25T01:41:42.000Z"
     },
     {
       "id": "d9f3f34d-35aa-4d1f-833f-71728fed4a1d",
@@ -17033,16 +17413,6 @@
       "posted": "2026-11-17T02:44:35.000Z"
     },
     {
-      "id": "cea336b4-1147-402b-9c76-6b7ed2757eee",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "Laborie Medical Technologies",
-      "title": "Software Engineer 1",
-      "location": "Portsmouth, NH",
-      "url": "https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false",
-      "posted": "2026-11-17T02:35:03.000Z"
-    },
-    {
       "id": "021f015b-b917-463c-b8e2-3be7537190e8",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -17203,26 +17573,6 @@
       "posted": "2026-11-15T13:05:18.000Z"
     },
     {
-      "id": "fa9064c0-0265-467b-a7af-df004ecb9b94",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Viavi Solutions",
-      "title": "Software Engineering Co-op",
-      "location": "Germantown, MD",
-      "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1",
-      "posted": "2026-11-15T00:00:00.000Z"
-    },
-    {
-      "id": "c1425ae2-392c-49bf-85ed-ed6b1a855c66",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Tesla",
-      "title": "Electrical Engineer Intern - High Speed Hardware Design",
-      "location": "Palo Alto, CA",
-      "url": "https://www.tesla.com/careers/search/job/289951",
-      "posted": "2026-11-14T10:15:06.000Z"
-    },
-    {
       "id": "481e7f7b-50a3-4a33-8569-0c62137abc99",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -17293,16 +17643,6 @@
       "posted": "2026-11-13T23:02:50.000Z"
     },
     {
-      "id": "2893eedc-72f1-40de-824d-9bcf11d29bd1",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Samsung",
-      "title": "SSD Firmware Development Intern",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003",
-      "posted": "2026-11-13T18:59:33.000Z"
-    },
-    {
       "id": "a3d839b5-c0d2-421b-9448-1b4774c25796",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -17311,36 +17651,6 @@
       "location": "New Orleans, LA",
       "url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2296",
       "posted": "2026-11-13T15:08:55.000Z"
-    },
-    {
-      "id": "2436a9bc-c87c-47b3-a3e7-79f38d89f206",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Watlow",
-      "title": "Product Development Co-op",
-      "location": "St. Louis, MO",
-      "url": "https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20020",
-      "posted": "2026-11-13T07:00:00.000Z"
-    },
-    {
-      "id": "d4aaacf7-470e-48ba-aa9e-059dc2d01890",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Reliable Robotics",
-      "title": "FPGA Design Engineer Intern",
-      "location": "Mountain View, CA",
-      "url": "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true",
-      "posted": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "81cfb0db-2e35-4ab7-8ded-f4e7d0b805ea",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Reliable Robotics",
-      "title": "Flight Software Engineer Intern",
-      "location": "Mountain View, CA",
-      "url": "https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed/application?embed=true",
-      "posted": "2026-11-13T00:00:00.000Z"
     },
     {
       "id": "dcad63ca-676a-4159-a102-8c42f2d872c5",
@@ -17363,26 +17673,6 @@
       "posted": "2026-11-13T00:00:00.000Z"
     },
     {
-      "id": "f8280cc7-0c12-485c-b8d7-22a70575c15a",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "Sierra Nevada Corporation",
-      "title": "Software Engineer 1",
-      "location": "Lone Tree, CO",
-      "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292",
-      "posted": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "2012de0c-dde8-4f5e-bdc0-f7cf6130e697",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "Everest",
-      "title": "Information Technology Rotational Development Program",
-      "location": "Warren, NJ",
-      "url": "https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2026-Underwriting-Rotational-Development-Program_R6900",
-      "posted": "2026-11-13T00:00:00.000Z"
-    },
-    {
       "id": "1332af85-c2e4-4da6-acae-d725ad35e07d",
       "type": "New Grad",
       "category": "Product",
@@ -17393,16 +17683,6 @@
       "posted": "2026-11-13T00:00:00.000Z"
     },
     {
-      "id": "37bf0c0b-a114-4602-8750-fd6dbab9ca2d",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Zoox",
-      "title": "Firmware Engineer Intern - FW Core System Services",
-      "location": "Seattle, WA; Foster City, CA; San Diego, CA",
-      "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply",
-      "posted": "2026-11-12T23:32:42.000Z"
-    },
-    {
       "id": "c6a1f701-7935-4494-836a-90ea41b8bf38",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -17411,26 +17691,6 @@
       "location": "Upper Marlboro, MD",
       "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2615778",
       "posted": "2026-11-12T23:08:20.000Z"
-    },
-    {
-      "id": "daa09c11-0467-422f-9569-4d9ea490336c",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Lightmatter",
-      "title": "Electrical Engineer Intern",
-      "location": "Mountain View, CA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5479814008",
-      "posted": "2026-11-12T22:53:55.000Z"
-    },
-    {
-      "id": "af15f3fd-75c2-49a5-b6e4-2588f738ef9c",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Lightmatter",
-      "title": "Electrical Engineer Intern",
-      "location": "Boston, MA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473816008",
-      "posted": "2026-11-12T22:48:39.000Z"
     },
     {
       "id": "d195e49a-0c54-46a9-aba8-414e38f7ec6d",
@@ -17453,16 +17713,6 @@
       "posted": "2026-11-12T17:40:58.000Z"
     },
     {
-      "id": "d0ffdbce-6964-4f14-9040-25a5e9369505",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "Mission Modeling, Simulation & Software Engineer New Grad",
-      "location": "Laurel, MD",
-      "url": "https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us",
-      "posted": "2026-11-12T13:43:00.000Z"
-    },
-    {
       "id": "d23e8795-f5a4-4ab6-ade3-fd8a3399594b",
       "type": "Internship",
       "category": "Product",
@@ -17483,26 +17733,6 @@
       "posted": "2026-11-12T01:08:00.000Z"
     },
     {
-      "id": "90f83c10-7dfd-4e63-a95c-5a362f8e27a7",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "SK hynix",
-      "title": "Embedded Software Engineer Intern",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009",
-      "posted": "2026-11-12T00:52:01.000Z"
-    },
-    {
-      "id": "8d237a0d-045d-496c-8e1a-708b4d6c89a4",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Lightmatter",
-      "title": "Package Layout Automation Intern",
-      "location": "Mountain View, CA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473740008",
-      "posted": "2026-11-12T00:10:30.000Z"
-    },
-    {
       "id": "5c173e74-4c74-4c21-b1ec-785ca9fac6d8",
       "type": "Internship",
       "category": "Quant",
@@ -17520,16 +17750,6 @@
       "title": "Product Management Intern",
       "location": "Colorado Springs, CO",
       "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838",
-      "posted": "2026-11-12T00:00:00.000Z"
-    },
-    {
-      "id": "9fa2eb47-a66a-4b1a-8312-5931c405f743",
-      "type": "New Grad",
-      "category": "Software",
-      "company": "CDK Global",
-      "title": "Associate Database Engineer",
-      "location": "Austin, TX",
-      "url": "https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Database-Engineer_JR9386",
       "posted": "2026-11-12T00:00:00.000Z"
     },
     {
@@ -17561,26 +17781,6 @@
       "location": "Remote in USA",
       "url": "https://careers.upstart.com/jobs?gh_jid=8360595",
       "posted": "2026-11-11T20:09:54.000Z"
-    },
-    {
-      "id": "57e7d759-c401-447e-9555-e80a8eb1261f",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Lightmatter",
-      "title": "Analog Engineering Intern - Summer 2027",
-      "location": "Mountain View, CA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008",
-      "posted": "2026-11-11T18:27:35.000Z"
-    },
-    {
-      "id": "cb97248f-6ae3-4ec9-ad6e-72e4f688e819",
-      "type": "Internship",
-      "category": "Hardware",
-      "company": "Lightmatter",
-      "title": "Analog Engineering Intern",
-      "location": "Mountain View, CA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008",
-      "posted": "2026-11-11T18:07:08.000Z"
     },
     {
       "id": "c864d285-4146-4dcb-9954-2980d59466ce",
@@ -17711,6 +17911,16 @@
       "location": "Middletown, RI",
       "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619012",
       "posted": "2026-11-10T23:27:00.000Z"
+    },
+    {
+      "id": "ceccfb7b-29b9-4511-8837-7cc151084331",
+      "type": "New Grad",
+      "category": "Hardware",
+      "company": "L3Harris Technologies",
+      "title": "Associate Systems Engineer",
+      "location": "Carlsbad, CA",
+      "url": "https://jobs.l3harris.com/job/Carlsbad-Associate,-Systems-Engineer-CA-92009/1449623600/?ats=successfactors",
+      "posted": "2026-11-10T23:09:33.000Z"
     },
     {
       "id": "ac0fd5e4-0271-4573-944f-6d16f2301fa3",
@@ -17880,16 +18090,6 @@
       "title": "Category Insights Analyst",
       "location": "Dallas, TX; Chicago, IL; Boise, ID; St. Louis, MO",
       "url": "https://uscareers2-asm.icims.com/jobs/442816/job?mobile=true&needsRedirect=false",
-      "posted": "2026-11-09T00:00:00.000Z"
-    },
-    {
-      "id": "25d815fb-7852-422c-9aa1-51f65c1a673e",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "TTM Technologies",
-      "title": "Electrical Design Engineer 1",
-      "location": "Farmingdale, NY",
-      "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517",
       "posted": "2026-11-09T00:00:00.000Z"
     },
     {
@@ -18503,16 +18703,6 @@
       "posted": "2026-10-30T17:18:43.000Z"
     },
     {
-      "id": "e2418bb2-d0c3-4dbe-8eb2-215baa5fd805",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "ASRC Federal",
-      "title": "Computer Engineer",
-      "location": "Oklahoma City, OK",
-      "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30806",
-      "posted": "2026-10-30T04:00:00.000Z"
-    },
-    {
       "id": "05dde452-e00b-4d52-bcf6-a81fc30f3ddb",
       "type": "Internship",
       "category": "Product",
@@ -18913,16 +19103,6 @@
       "posted": "2026-10-23T01:50:22.000Z"
     },
     {
-      "id": "2c0d014e-b3e2-4777-a2cf-3a3a7c8e3908",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Amazon",
-      "title": "ASIC Engineer Early Career",
-      "location": "Redmond, WA; Cupertino, CA; San Diego, CA",
-      "url": "https://amazon.jobs/en/jobs/10576621/asic-engineer-early-career-2027-project-leo",
-      "posted": "2026-10-23T01:45:38.000Z"
-    },
-    {
       "id": "a3c08b27-b3c5-48e9-bcfa-73d319e979a0",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -18953,26 +19133,6 @@
       "posted": "2026-10-23T00:00:00.000Z"
     },
     {
-      "id": "2dc5b887-d71f-4190-9333-2441f642efce",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Qualcomm",
-      "title": "ASIC Design Engineer - Multiple Teams",
-      "location": "San Diego, CA",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446721432288",
-      "posted": "2026-10-22T22:26:15.000Z"
-    },
-    {
-      "id": "635c59aa-ba50-475e-b715-7d39871ef598",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Rendezvous Robotics",
-      "title": "Flight Software Engineer – Early Career",
-      "location": "Golden, CO",
-      "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009",
-      "posted": "2026-10-22T18:33:15.000Z"
-    },
-    {
       "id": "45a33390-e3d3-4475-8ae9-1e37c162103a",
       "type": "Internship",
       "category": "Quant",
@@ -18983,16 +19143,6 @@
       "posted": "2026-10-22T14:55:00.000Z"
     },
     {
-      "id": "696b3354-b0bb-4ad0-bd2d-554d875e4e12",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Aerotech",
-      "title": "Software Engineer - Embedded Development",
-      "location": "Pittsburgh, PA",
-      "url": "https://aerotech.applytojob.com/apply/qvl9WUuH2i/Software-Engineer-Embedded-Development",
-      "posted": "2026-10-22T14:30:42.000Z"
-    },
-    {
       "id": "90126943-996a-4235-bb88-26c2405d1cde",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -19001,16 +19151,6 @@
       "location": "Boston, MA",
       "url": "https://jobs.lever.co/algorex/cf93bbb8-6b46-430b-8554-6fab5aa8e719/apply",
       "posted": "2026-10-22T14:16:53.000Z"
-    },
-    {
-      "id": "f970364b-ba46-4607-8459-05ce7311e1b5",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Amazon",
-      "title": "Robotics Embedded Software Development Engineer",
-      "location": "North Reading, MA; Westborough, MA",
-      "url": "https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer",
-      "posted": "2026-10-22T06:15:51.000Z"
     },
     {
       "id": "ceafe55a-b038-4f84-97a8-40d747032438",
@@ -19033,36 +19173,6 @@
       "posted": "2026-10-22T00:00:00.000Z"
     },
     {
-      "id": "a3285bb6-1d7f-402a-9a98-66384df22212",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Micron Technology",
-      "title": "DRAM Product Development Engineer New Grad",
-      "location": "Boise, ID",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer-DRAM-Product-Development-Engineer_JR114840",
-      "posted": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "56691694-24a2-4270-86d5-99a893ff4d4e",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Micron Technology",
-      "title": "DRAM Design Engineer New Grad",
-      "location": "Boise, ID",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR115580",
-      "posted": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "c42e8b63-0df3-4d50-ae88-5f14dca2475f",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Micron Technology",
-      "title": "Memory Design Engineer New Grad - Engineer - Ddeg Ip Development",
-      "location": "Boise, ID",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/SR-ENGINEER--DDEG-IP-DEVELOPMENT_JR115388",
-      "posted": "2026-10-22T00:00:00.000Z"
-    },
-    {
       "id": "5b0e9d21-c3ae-4d90-942f-5d0d6ac9c90b",
       "type": "New Grad",
       "category": "AI/ML/Data",
@@ -19070,26 +19180,6 @@
       "title": "Data Scientist",
       "location": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
       "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University---Data-Scientist_R0252282",
-      "posted": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "d7e1c685-49ab-4932-ade0-d310ad6e4261",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "NVIDIA",
-      "title": "Silicon Co-Design Engineer New Grad",
-      "location": "United States",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Silicon-Co-Design-Engineer---New-College-Grad-2026_JR2027335",
-      "posted": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "8acaba1b-7236-409b-b936-aa2cfe23469a",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Graduate Electrical Hardware Engineer 1",
-      "location": "Chippewa Falls, WI",
-      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Graduate-Electrical-Hdwr-Engineer-I_1213433",
       "posted": "2026-10-22T00:00:00.000Z"
     },
     {
@@ -19101,16 +19191,6 @@
       "location": "Pittsburgh, PA",
       "url": "https://careers-gdms.icims.com/jobs/75777/job?mobile=true&needsRedirect=false",
       "posted": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "e5234582-3d6d-4fef-b252-f20d885c21f4",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Apple",
-      "title": "Software Engineer - SoC Level Validation Engineer",
-      "location": "Austin, TX; Beaverton, OR; Waltham, MA; Cupertino, CA; San Diego, CA",
-      "url": "https://jobs.apple.com/en-us/details/200690790",
-      "posted": "2026-10-21T22:41:43.000Z"
     },
     {
       "id": "a06a1856-cdbd-4ca1-a106-b34bbefe114b",
@@ -19131,26 +19211,6 @@
       "location": "Seattle, WA; Washington, DC; Costa Mesa, CA",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007",
       "posted": "2026-10-21T22:06:15.000Z"
-    },
-    {
-      "id": "844c1760-dfb8-4559-a3a8-832a2d23951c",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "Orbis Operations",
-      "title": "Research Engineer - AI",
-      "location": "Remote in USA",
-      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009",
-      "posted": "2026-10-21T19:35:51.000Z"
-    },
-    {
-      "id": "6262f2d0-20f0-4c4a-bff1-46d7949006f2",
-      "type": "New Grad",
-      "category": "Hardware",
-      "company": "Draper",
-      "title": "Analog Hardware Design Engineer 1",
-      "location": "Cambridge, MA",
-      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Power-Engineer-1_JR003062",
-      "posted": "2026-10-21T00:00:00.000Z"
     },
     {
       "id": "3c3ebea2-2295-48b9-9150-700414ddb4e5",
@@ -19761,66 +19821,6 @@
       "location": "Cincinnati, OH",
       "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Manager_R000159869",
       "posted": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "a18335f9-cc27-44ee-9d1c-b70b85166570",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "SciTec",
-      "title": "Associate / Staff Mission Data Analyst",
-      "location": "Boulder, CO",
-      "url": "https://apply.workable.com/scitec/j/3896AA01B7/apply",
-      "posted": "2026-09-29T22:22:02.000Z"
-    },
-    {
-      "id": "e6183713-4669-4666-9aab-e150d2592a48",
-      "type": "Internship",
-      "category": "Product",
-      "company": "Acuity",
-      "title": "Product Management Technology Intern",
-      "location": "Conyers, GA",
-      "url": "https://careers.acuityinc.com/job/Conyers-Intern-Product-Management-Technology-GA-30012/1435075400/?ats=successfactors",
-      "posted": "2026-09-29T22:17:17.000Z"
-    },
-    {
-      "id": "8332f74f-5db8-4475-8cad-2be012c69b2c",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "Star Mountain Capital",
-      "title": "Analyst – Business Operations & Intelligence",
-      "location": "Tampa, FL",
-      "url": "https://job-boards.greenhouse.io/starmountaincapital/jobs/4424160009",
-      "posted": "2026-09-29T15:39:19.000Z"
-    },
-    {
-      "id": "a3a1c5c1-54f5-4e78-91a2-6b283f2333fd",
-      "type": "New Grad",
-      "category": "AI/ML/Data",
-      "company": "Internet Brands",
-      "title": "Associate AI Research & Operations Analyst",
-      "location": "El Segundo, CA",
-      "url": "https://jobs.jobvite.com/internetbrands/job/ouLOAfwn?nl=1&nl=1&fr=false",
-      "posted": "2026-09-28T22:20:10.000Z"
-    },
-    {
-      "id": "c2bad99a-0049-4c2e-89dc-30014446f953",
-      "type": "New Grad",
-      "category": "Product",
-      "company": "Alto-Shaam",
-      "title": "Associate Product Manager",
-      "location": "Menomonee Falls, WI",
-      "url": "https://jobs.smartrecruiters.com/Alto-Shaam/744000152265170",
-      "posted": "2026-09-28T22:11:14.000Z"
-    },
-    {
-      "id": "a273034e-3b57-4e7a-9eaa-23b7e5d751d3",
-      "type": "Internship",
-      "category": "Product",
-      "company": "UL Solutions",
-      "title": "Product Management Intern",
-      "location": "Northbrook, IL; Chicago, IL",
-      "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625",
-      "posted": "2026-09-28T22:06:10.000Z"
     }
   ]
 }
